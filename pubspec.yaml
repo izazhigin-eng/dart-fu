@@ -1,0 +1,14 @@
+name: dart_bd
+description: A sample command-line application with basic argument parsing.
+version: 0.0.1
+# repository: https://github.com/my_org/my_repo
+
+environment:
+  sdk: ^3.10.7
+
+# Add regular dependencies here.
+dependencies:
+  args: ^2.7.0
+  sqlite3_web: ^0.7.1
+dev_dependencies:
+  test: ^1.24.0
